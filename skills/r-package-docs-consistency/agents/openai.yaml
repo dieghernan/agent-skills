@@ -1,0 +1,4 @@
+interface:
+  display_name: "R package docs consistency"
+  short_description: "Align R package documentation."
+  default_prompt: "Review this R package documentation for roxygen2, DESCRIPTION and pkgdown consistency."

@@ -1,0 +1,6 @@
+interface:
+  display_name: "GitHub repo triage"
+  short_description: "Audit labels, issues, PRs and branches"
+  default_prompt: "Use $github-repo-triage to audit my GitHub repositories, apply only clear safe maintenance changes and summarize the result."
+policy:
+  allow_implicit_invocation: true
