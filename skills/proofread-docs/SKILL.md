@@ -1,7 +1,11 @@
 ---
 name: proofread-docs
-description: |
-  Domain expertise for reviewing prose documentation (vignettes, README, etc.).
+description: >-
+  Proofread and improve prose documentation in R packages: vignettes
+  (Quarto or R Markdown), README, NEWS.md, index.qmd and package website
+  content. Fix typos, grammar, clarity and style consistency without
+  modifying executable code. Use when the user asks to proofread, review
+  or polish documentation prose, vignettes or README/NEWS files.
 ---
 
 # Skill: Proofread documentation files

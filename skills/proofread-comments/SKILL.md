@@ -1,6 +1,11 @@
 ---
 name: proofread-comments
-description: Domain expertise for reviewing roxygen2 and inline R comments.
+description: >-
+  Proofread and improve roxygen2 documentation comments and inline code
+  comments in R source files: fix typos, grammar, clarity and style
+  consistency without changing code behavior. Use when the user asks to
+  proofread, review or polish roxygen2 docs, @param/@return/@examples
+  tags or code comments in an R package.
 ---
 
 # Skill: Proofread comments and roxygen2 documentation

@@ -7,6 +7,9 @@ description: >-
   Use when the user asks to review labels, unlabeled issues, open issues or PRs,
   Discussions answers, branch cleanup, pkgcheck issues, or repo-by-repo GitHub
   triage across many repositories.
+compatibility: >-
+  Requires the GitHub CLI (gh), authenticated, and PowerShell 7+ (pwsh)
+  to run the bundled scripts/github-repo-triage.ps1 snapshot script.
 ---
 
 # GitHub Repo Triage
@@ -56,6 +59,9 @@ Allowed repo-specific labels include labels such as `bot`, `dependencies`,
 `github_actions`, `q&a :grey_question:`, `not-downloading`, package-domain
 labels and GitHub default labels. Normalize their descriptions, but do not
 delete them unless the user explicitly asks.
+
+See [references/label-policy.md](references/label-policy.md) for the full
+label policy: canonical names, colors, descriptions and normalization rules.
 
 ## Recommended Workflow
 
