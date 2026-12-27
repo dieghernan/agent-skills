@@ -110,6 +110,21 @@ When a new non-internal documentation topic is added, also add it to
 `_pkgdown.yml` and run `pkgdown::check_pkgdown()` to confirm it appears in the
 reference index.
 
+### Internal functions
+
+Follow the [tidyverse documentation guide](https://style.tidyverse.org/documentation.html#internal-functions):
+document internal functions with roxygen2 comments and `@noRd`, which suppresses
+`.Rd` generation. Add missing documentation only when the task includes
+documentation completeness; a proofreading-only task does not authorize it.
+
+- Keep internal functions unexported. Do not add them to the pkgdown reference
+  index merely because they have roxygen2 comments.
+- Preserve existing internal help topics and shared `@rdname` topics unless
+  changing them is explicitly in scope. Do not delete their tags or add `@noRd`
+  solely because the functions are internal.
+- Regenerate documentation after roxygen2 edits and inspect generated changes
+  for unintended removals or changes to `NAMESPACE`.
+
 ### `@title`
 
 -   Short, descriptive, sentence case.

@@ -206,11 +206,20 @@ When the task includes package documentation completeness:
   documentation.
 - Internal functions should be documented with roxygen2 comments and use
   `@noRd` to prevent `.Rd` files from being generated.
+- Keep internal functions unexported and out of the pkgdown reference index
+  when they use `@noRd`. Do not add `@export` just to document them.
+- Preserve existing internal help topics and shared `@rdname` topics unless
+  changing them is explicitly in scope; do not suppress them automatically.
 - Wrap roxygen2 comments at 80 characters.
 - Whenever you add a new non-internal documentation topic, also add the topic
   to `_pkgdown.yml`.
 - Use `pkgdown::check_pkgdown()` to check that all topics are included in the
   reference index.
+
+This follows the [tidyverse documentation guide](https://style.tidyverse.org/documentation.html#internal-functions).
+Do not add missing internal documentation during a prose-only proofreading
+task. If roxygen2 edits are in scope, regenerate documentation and inspect the
+generated changes for unintended removals or changes to `NAMESPACE`.
 
 ## `NEWS.md`
 

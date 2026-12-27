@@ -85,6 +85,12 @@ Primary reference:
 - **S3:** document the generic as a function. Document methods separately
   when they have distinct behavior or arguments, link them to the generic and
   export registered methods as required.
+- **Internal functions:** follow the tidyverse documentation guide: use
+  roxygen2 comments and `@noRd` to suppress `.Rd` generation. Keep functions
+  unexported and do not add `@noRd` blocks to the pkgdown reference index.
+  Add missing documentation only when completeness is in scope. Preserve
+  existing internal help topics and shared `@rdname` topics unless changing
+  them is explicitly requested; do not suppress them automatically.
 - **Datasets:** document a quoted dataset name. Do not add `@export`; use
   `@format` and `@source` when useful.
 - **Package topics:** document the `"_PACKAGE"` sentinel and keep
