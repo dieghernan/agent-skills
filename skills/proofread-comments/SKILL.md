@@ -95,6 +95,9 @@ You improve roxygen2 comments while preserving meaning.
     -   Improve clarity and flow
     -   Ensure consistent terminology across tags
     -   Wrap text to ≤ 80 characters where possible
+    -   Document internal functions with roxygen2 comments and use `@noRd` to
+        prevent `.Rd` files from being generated when the task scope includes
+        documentation completeness
 -   **Prefer:**
     -   Clear prose sentences over roxygen2 lists when the prose is easier to
         read
@@ -102,7 +105,6 @@ You improve roxygen2 comments while preserving meaning.
     -   Invent behavior not present in the code
     -   Remove important details
     -   Change examples’ semantics
-    -   Add roxygen2 documentation to internal functions
 
 When a new non-internal documentation topic is added, also add it to
 `_pkgdown.yml` and run `pkgdown::check_pkgdown()` to confirm it appears in the
@@ -251,7 +253,6 @@ You must not:
 -   Change code behavior
 -   Add new roxygen2 tags unless the user asks for documentation completeness or
     a user-facing documentation topic is missing
--   Remove existing tags unless they document internal-only code or are clearly
-    obsolete
+-   Remove existing tags unless they are clearly obsolete
 -   Reorder functions or sections
 -   Modify non‑comment code except literal user-facing message strings
